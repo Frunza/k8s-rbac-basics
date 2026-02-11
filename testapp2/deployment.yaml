@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: testapp2
+  namespace: testapp2
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: testapp2
+  template:
+    metadata:
+      labels:
+        app: testapp2
+    spec:
+      containers:
+        - name: testapp2
+          image: hashicorp/http-echo:latest
+          args:
+            - "-text=Test App 2 is Working!"
+          ports:
+            - name: http
+              containerPort: 5678

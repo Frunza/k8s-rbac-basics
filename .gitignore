@@ -1,0 +1,3 @@
+testapp-kubeconfig.yaml
+cluster-full-access-kubeconfig.yaml
+cluster-read-only-kubeconfig.yaml
